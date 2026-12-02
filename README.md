@@ -12,6 +12,9 @@
     <img src="https://img.shields.io/badge/Deploy-Docker%20Compose-2496ED?style=flat" alt="Docker Compose" />
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat" alt="MIT License" /></a>
   </p>
+  <p>
+    <strong>Live Deployment:</strong> <a href="https://3.111.52.242.sslip.io">https://3.111.52.242.sslip.io</a>
+  </p>
 </div>
 
 ---
@@ -20,8 +23,15 @@
 
 CyberSahayak is a bilingual (English and Hindi) citizen cybersecurity platform built for everyday internet users in India. It brings together link, message, and UPI scam detection, static file and Android APK inspection, a conversational AI assistant with natural Indian voice playback, an interactive scam awareness game, and an AI-assisted **1930 Cyber Crime Complaint** generator that outputs authentic, submission-ready A4 police complaint PDFs.
 
-- **Live Deployment**: [https://3.111.52.242.sslip.io](https://3.111.52.242.sslip.io)
-- **Account Access**: Register a new account via `/register` (15+ character password enforced; no hardcoded default credentials).
+## Live Deployment
+
+| Item | Details |
+| :--- | :--- |
+| **Live Web App** | [https://3.111.52.242.sslip.io](https://3.111.52.242.sslip.io) |
+| **Hosting** | AWS EC2 (`ap-south-1` Mumbai, Ubuntu 24.04 LTS) |
+| **Runtime** | Docker Compose (React/Nginx frontend, FastAPI backend, PostgreSQL 15) |
+| **TLS / HTTPS** | Caddy reverse proxy with automatic Let's Encrypt SSL (enables browser voice input) |
+| **Access** | Sign up at `/register` (15+ character password enforced; no hardcoded default credentials) |
 
 ---
 
