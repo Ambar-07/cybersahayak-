@@ -46,7 +46,7 @@ CyberSahayak is a bilingual (English and Hindi) citizen cybersecurity platform b
 
 ### Landing Experience
 
-![CyberSahayak Interactive Landing Demo](docs/screenshots/landing-demo.gif)
+![CyberSahayak Interactive Landing Demo](docs/screenshots/landing-demo.webp)
 
 ---
 
