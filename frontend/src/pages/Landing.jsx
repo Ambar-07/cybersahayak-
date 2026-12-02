@@ -6,7 +6,7 @@ import {
   ChevronRight, ArrowUpRight
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import HexagonBackground from '@/components/ui/HexagonBackground';
+import SanctuaryBackground from '@/components/ui/SanctuaryBackground';
 import PillDropdownNav from '@/components/ui/PillDropdownNav';
 
 const FEATURES = [
@@ -76,7 +76,7 @@ export default function Landing() {
     <div className="min-h-screen flex flex-col bg-transparent text-zinc-100 relative z-0 overflow-x-hidden selection:bg-emerald-500/30 selection:text-emerald-200">
 
       {/* Reactive Background */}
-      <HexagonBackground />
+      <SanctuaryBackground />
 
       {/* Top Navigation */}
       <PillDropdownNav />
@@ -85,7 +85,7 @@ export default function Landing() {
       <main className="relative z-10 flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Hero Section */}
-        <section className="min-h-screen flex flex-col items-center justify-center text-center max-w-3xl mx-auto pt-20 pb-16 relative">
+        <section className="min-h-screen flex flex-col items-center justify-center text-center max-w-3xl mx-auto pt-16 pb-28 sm:pb-32 relative">
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[560px] max-w-[88vw] h-[280px] bg-[radial-gradient(ellipse_at_center,_rgba(4,5,6,0.35)_0%,_transparent_75%)] blur-3xl -z-10 pointer-events-none" />
 
           <motion.h1

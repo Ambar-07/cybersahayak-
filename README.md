@@ -46,9 +46,7 @@ CyberSahayak is a bilingual (English and Hindi) citizen cybersecurity platform b
 
 ### Landing Experience
 
-| Desktop | Mobile |
-| :---: | :---: |
-| ![CyberSahayak Desktop Landing](docs/screenshots/landing-desktop.png) | ![CyberSahayak Mobile Landing](docs/screenshots/landing-mobile.png) |
+![CyberSahayak Interactive Landing Demo](docs/screenshots/landing-demo.gif)
 
 ---
 
@@ -102,11 +100,11 @@ Static inspection for documents, archives, scripts, and Android `.apk` installer
 
 ---
 
-### Mobile Navigation
+### Mobile Experience
 
-<div align="center">
-  <img src="docs/screenshots/mobile-drawer.png" alt="Mobile Navigation Drawer" width="320" />
-</div>
+| Mobile Landing | Mobile Navigation Drawer |
+| :---: | :---: |
+| <img src="docs/screenshots/landing-mobile.png" alt="CyberSahayak Mobile Landing" width="300" /> | <img src="docs/screenshots/mobile-drawer.png" alt="Mobile Navigation Drawer" width="300" /> |
 
 ---
 

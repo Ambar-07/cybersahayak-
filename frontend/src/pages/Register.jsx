@@ -7,7 +7,7 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Card, CardContent, CardHeader } from '@/components/ui/card';
 import { Alert, AlertDescription } from '@/components/ui/alert';
-import HexagonBackground from '@/components/ui/HexagonBackground';
+import SanctuaryBackground from '@/components/ui/SanctuaryBackground';
 
 function getPasswordStrength(password) {
   if (!password) return { score: 0, label: '', color: '' };
@@ -59,7 +59,7 @@ export default function Register() {
     <div className="min-h-screen flex flex-col items-center justify-center p-4 sm:p-6 relative overflow-hidden bg-[#070809] selection:bg-emerald-500/30 selection:text-emerald-200">
       
       {/* REACTIVE BACKGROUND */}
-      <HexagonBackground />
+      <SanctuaryBackground variant="auth" />
 
       {/* TOP BRAND BAR */}
       <div className="absolute top-0 inset-x-0 w-full max-w-7xl mx-auto px-4 sm:px-6 py-4 sm:py-6 flex items-center justify-between z-20">

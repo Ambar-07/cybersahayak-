@@ -7,7 +7,7 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Card, CardContent, CardHeader } from '@/components/ui/card';
 import { Alert, AlertDescription } from '@/components/ui/alert';
-import HexagonBackground from '@/components/ui/HexagonBackground';
+import SanctuaryBackground from '@/components/ui/SanctuaryBackground';
 
 export default function ForgotPassword() {
   const [step, setStep] = useState(1);
@@ -57,7 +57,7 @@ export default function ForgotPassword() {
     <div className="min-h-screen flex flex-col items-center justify-center p-4 sm:p-6 relative overflow-hidden bg-[#070809] selection:bg-amber-500/30 selection:text-amber-200">
       
       {/* REACTIVE BACKGROUND */}
-      <HexagonBackground />
+      <SanctuaryBackground variant="auth" />
 
       {/* TOP BRAND BAR */}
       <div className="absolute top-0 inset-x-0 w-full max-w-7xl mx-auto px-4 sm:px-6 py-4 sm:py-6 flex items-center justify-between z-20">

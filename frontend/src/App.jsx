@@ -17,6 +17,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
 import ChatPage from './pages/ChatPage';
+import SanctuaryBackground from '@/components/ui/SanctuaryBackground';
 import { Separator } from '@/components/ui/separator';
 import { TooltipProvider, Tooltip, TooltipTrigger, TooltipContent } from '@/components/ui/tooltip';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
@@ -489,13 +490,18 @@ function Layout({ children }) {
     setMobileMenuOpen(false);
   }, [location.pathname]);
 
+  const isDashboard = location.pathname === '/dashboard';
+
   return (
     <div className="flex h-screen max-h-screen w-full bg-[#070809] font-sans relative overflow-hidden text-zinc-100 selection:bg-emerald-500/30 selection:text-emerald-200">
-      {/* Subtle Ambient Aurora Glows */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none z-0">
-        <div className="absolute top-[-20%] left-[-10%] w-[50%] h-[50%] bg-emerald-500/5 blur-[120px] rounded-full" />
-        <div className="absolute bottom-[-20%] right-[-10%] w-[50%] h-[50%] bg-cyan-500/5 blur-[120px] rounded-full" />
-      </div>
+      {isDashboard ? (
+        <div className="absolute inset-0 overflow-hidden pointer-events-none z-0">
+          <div className="absolute top-[-20%] left-[-10%] w-[50%] h-[50%] bg-emerald-500/5 blur-[120px] rounded-full" />
+          <div className="absolute bottom-[-20%] right-[-10%] w-[50%] h-[50%] bg-cyan-500/5 blur-[120px] rounded-full" />
+        </div>
+      ) : (
+        <SanctuaryBackground variant="workspace" />
+      )}
 
       <Sidebar mobileOpen={mobileMenuOpen} onClose={() => setMobileMenuOpen(false)} />
       <div className="flex-1 flex flex-col h-full overflow-hidden relative z-10 min-w-0 min-h-0">
