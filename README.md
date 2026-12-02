@@ -4,16 +4,12 @@
   <p><strong>AI-Powered Citizen Cyber Defense, Scam Intelligence, and 1930 Complaint Platform</strong></p>
 
   <p>
-    <a href="https://3.111.52.242.sslip.io"><img src="https://img.shields.io/badge/Live%20Demo-Online-10b981?style=flat" alt="Live Demo" /></a>
     <img src="https://img.shields.io/badge/Backend-FastAPI-009688?style=flat" alt="FastAPI" />
     <img src="https://img.shields.io/badge/Frontend-React%2019-61DAFB?style=flat" alt="React 19" />
     <img src="https://img.shields.io/badge/Database-PostgreSQL%2015-336791?style=flat" alt="PostgreSQL 15" />
     <img src="https://img.shields.io/badge/AI%20%26%20Voice-Sarvam%20AI-6366f1?style=flat" alt="Sarvam AI" />
     <img src="https://img.shields.io/badge/Deploy-Docker%20Compose-2496ED?style=flat" alt="Docker Compose" />
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat" alt="MIT License" /></a>
-  </p>
-  <p>
-    <strong>Live Deployment:</strong> <a href="https://3.111.52.242.sslip.io">https://3.111.52.242.sslip.io</a>
   </p>
 </div>
 
@@ -23,11 +19,10 @@
 
 CyberSahayak is a bilingual (English and Hindi) citizen cybersecurity platform built for everyday internet users in India. It brings together link, message, and UPI scam detection, static file and Android APK inspection, a conversational AI assistant with natural Indian voice playback, an interactive scam awareness game, and an AI-assisted **1930 Cyber Crime Complaint** generator that outputs authentic, submission-ready A4 police complaint PDFs.
 
-## Live Deployment
+## Deployment Architecture
 
 | Item | Details |
 | :--- | :--- |
-| **Live Web App** | [https://3.111.52.242.sslip.io](https://3.111.52.242.sslip.io) |
 | **Hosting** | AWS EC2 (`ap-south-1` Mumbai, Ubuntu 24.04 LTS) |
 | **Runtime** | Docker Compose (React/Nginx frontend, FastAPI backend, PostgreSQL 15) |
 | **TLS / HTTPS** | Caddy reverse proxy with automatic Let's Encrypt SSL (enables browser voice input) |
