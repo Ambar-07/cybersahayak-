@@ -1,0 +1,120 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+@layer base {
+  :root {
+    /* ── shadcn/ui CSS variables (aligned to Landing page palette) ── */
+    --background: 210 13% 5%;          /* #070809 */
+    --foreground: 0 0% 98%;            /* #fafafa */
+    --card: 210 14% 7%;                /* #0c0d10 */
+    --card-foreground: 0 0% 98%;
+    --popover: 210 14% 7%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 152 76% 52%;            /* #10b981 emerald-500 */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 14% 11%;          /* slightly lighter than card */
+    --secondary-foreground: 0 0% 98%;
+    --muted: 210 14% 11%;
+    --muted-foreground: 210 11% 65%;   /* zinc-400 */
+    --accent: 152 76% 52%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 100% / 0.06;         /* subtle glass border matching dashboard */
+    --input: 0 0% 100% / 0.08;
+    --ring: 152 76% 52%;
+    --radius: 0.5rem;
+
+    /* ── CyberSahayak custom tokens ── */
+    --cs-bg:            #0e0d16;
+    --cs-surface:       #13121b;
+    --cs-surface-mid:   #1f1f28;
+    --cs-on-surface:    #e4e1ee;
+    --cs-on-surface-var:#c7c4d8;
+    --cs-outline:       #918fa1;
+    --cs-outline-var:   #464555;
+    --cs-primary:       #10b981;
+    --cs-primary-cont:  #10b981;
+    --cs-secondary:     #06b6d4;
+    --cs-success:       #34d399;
+    --cs-danger:        #f87171;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  #root {
+    height: 100%;
+    min-height: 100%;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: "ss01";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans font-semibold tracking-tight;
+    letter-spacing: -0.025em;
+  }
+
+  /* Typography scale */
+  .text-display-xxl { @apply text-[56px] font-light leading-[1.03] tracking-[-1.4px]; }
+  .text-display-xl  { @apply text-[48px] font-light leading-[1.15] tracking-[-0.96px]; }
+  .text-display-lg  { @apply text-[32px] font-light leading-[1.1]  tracking-[-0.64px]; }
+  .text-display-md  { @apply text-[26px] font-light leading-[1.12] tracking-[-0.26px]; }
+  .text-heading-lg  { @apply text-[22px] font-light leading-[1.1]  tracking-[-0.22px]; }
+  .text-heading-md  { @apply text-[20px] font-light leading-[1.4]  tracking-[-0.2px]; }
+  .text-heading-sm  { @apply text-[18px] font-light leading-[1.4]  tracking-normal; }
+  .text-body-lg     { @apply text-[16px] font-light leading-[1.4]  tracking-normal; }
+  .text-body-md     { @apply text-[15px] font-light leading-[1.4]  tracking-normal; }
+  .text-button-md   { @apply text-[16px] font-normal leading-none  tracking-normal; }
+  .text-button-sm   { @apply text-[14px] font-normal leading-none  tracking-normal; }
+  .text-caption     { @apply text-[13px] font-normal leading-[1.4] tracking-[-0.39px]; }
+  .text-micro       { @apply text-[11px] font-light leading-[1.4]  tracking-normal; }
+  .text-micro-cap   { @apply text-[10px] font-normal leading-[1.15] tracking-[0.1px] uppercase; }
+}
+
+/* Grid background removed in favor of ambient glows */
+
+/* Glassmorphism card */
+.glass-card {
+  background: rgba(19,18,27,0.7);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(70,69,85,0.5);
+  box-shadow: 0 40px 80px rgba(0,0,0,0.5), inset 0 0 0 1px rgba(255,255,255,0.04);
+}
+
+/* Hide scrollbars utility */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom sleek scrollbar utility */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 9999px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
